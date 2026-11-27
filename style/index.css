@@ -1,0 +1,23 @@
+body{
+    background-color:lightgray;
+    color:burlywood;
+}
+h1{
+    color:purple;
+    background-color:lightblue;
+}
+h2{
+    color:blueviolet;
+    background-color:lightgreen;
+}
+
+div{
+    background-color:lightyellow;
+    color:darkgreen;
+}
+a{
+    color:darkblue
+}
+p{
+    background-color:lightpink;
+}
